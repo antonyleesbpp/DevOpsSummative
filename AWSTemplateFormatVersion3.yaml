@@ -85,7 +85,6 @@ Resources:
           cat <<EOF > /var/www/html/index.html
             <html><body><h1>Yep, that works</h1></body></html>
           EOF
-
                 
 Outputs:
   WebsiteURL:
